@@ -27,7 +27,7 @@ jobs:
 
       # Create markdown documentation for the charts using helm-docs
       - name: Helm Docs GitHub Action
-        uses: losisin/helm-docs-github-action@v2.0.1
+        uses: losisin/helm-docs-github-action@v2.1.0
 
       # Keeps the README in sync with Chart.yaml and values.yaml after every
       # merge, e.g. the version badges after Renovate bumped appVersion and
